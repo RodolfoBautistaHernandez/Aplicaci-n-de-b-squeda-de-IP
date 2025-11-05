@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1861813_b_sque_0.user" name="x_1861813_b_sque_0.user">ed108b0dc309321002bbf8cc050131ec</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-05 02:37:05</sys_created_on>
+        <sys_id>a5108b0dc309321002bbf8cc050131ef</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ed108b0dc309321002bbf8cc050131ec</sys_name>
+        <sys_package display_value="IPLookup" source="x_1861813_b_sque_0">99108b0dc309321002bbf8cc050131c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IPLookup">99108b0dc309321002bbf8cc050131c6</sys_scope>
+        <sys_update_name>sys_embedded_help_role_a5108b0dc309321002bbf8cc050131ef</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 02:37:05</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

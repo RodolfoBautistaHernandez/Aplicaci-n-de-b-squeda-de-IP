@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="no_attachment=true" db_object_id="cb6f2db2f1f322108bb2efdbde054c42" label="Create Table" max_length="40" name="v_table_creator" type="collection">
+        <element label="IPAddressInfo" max_length="40" name="x_1861813_b_sque_0_ipaddressinfo" type="string"/>
+    </element>
+</database>
